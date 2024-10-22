@@ -1,0 +1,60 @@
+# Team 13 - Flexpass Progress Reports
+
+Weekly progress reports for the 2024 Fall semester. Each week, copy-paste the template, then add a few bullet points for what you did that week. You can include images by putting them in the images folder, and referencing like this:
+
+
+Template:
+## 9/30-10/7
+### Aravind Adusumalli
+Starting the paper. Finishing up the draft and sending feedback. 
+
+### Alex Hamilton
+Finish the paper and feedback. 
+
+### Mehreen Khan
+Finish the paper and feedback. 
+
+### Maanit Malhan
+Finish the paper and feedback. Emailed ITS asking about the database. 
+
+### Chikwendu Mgbechi
+Finish the paper and feedback. Started learning ReactJS.
+------------------------------
+
+## 10/8-10/13
+### As a team
+We decided to make ReactJS the frontend of our project. 
+
+### Aravind Adusumalli
+Did index.html file for main webpage. Made document for color, font, and suggestions for use. Made diagram for layout of webpage.
+
+### Alex Hamilton
+Researched pros and cons of Vue.js, learned the basics of React.js
+
+### Mehreen Khan
+Researched pros and cons for ReactJS, looked into the foundation of react since it uses JavaScript, intro to JSX.
+
+### Maanit Malhan
+Created Jira. Assigned work for team members. Then worked on creating some file required structure for the website. I also created a rough draft of the home page and pushed it all to GitHub. Still have no updates from ITS. 
+
+### Chikwendu Mgbechi
+Researched pros and cons of svelte, did a few refreshers of JavaScript, learned the basics of ReactJS
+
+
+## 10/14-10/21
+
+### Aravind Adusumalli
+Get the home page started. Base level implementation of home page. Explain what the application is and features. Started Paper.
+
+### Alex Hamilton
+Made a rough MySQL, Express, NodeJS backend. Getting a student with their ID. Inserting data algorithmn.
+
+### Mehreen Khan
+Finalized the Header and footer. Changed the index.css file. 
+
+### Maanit Malhan
+Updated from ITS. I started work on the Menu Page. I looked into webscrapper API for the menu data.  
+
+### Chikwendu Mgbechi
+Started populating the fake data. Min 5000 users. Schema Made. 
+
