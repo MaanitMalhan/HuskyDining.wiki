@@ -47,8 +47,9 @@ Researched pros and cons of svelte, did a few refreshers of JavaScript, learned 
 Get the home page started. Base level implementation of home page. Explain what the application is and features. Started Paper.
 
 ### Alex Hamilton
-Made a rough MySQL, Express, NodeJS backend. Getting a student with their ID. Inserting data algorithmn.
-
+ Built a rough backend using MySQL, express, and node with a simple schematic including the peoplesoft, netid, name, flex passes, and points. Included http requests of get all students and get student matching peoplesoft id. 
+Made a template for the fake data algorithm to randomly create names and insert into the database. 
+ 
 ### Mehreen Khan
 Finalized the Header and footer. Changed the index.css file. 
 
