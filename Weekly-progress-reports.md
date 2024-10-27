@@ -59,3 +59,18 @@ Updated from ITS. I started work on the Menu Page. I looked into webscrapper API
 ### Chikwendu Mgbechi
 Started populating the fake data. Min 5000 users. Schema Made. 
 
+## 10/21-10/28
+
+### Aravind Adusumalli
+
+
+### Alex Hamilton
+
+ 
+### Mehreen Khan
+
+
+### Maanit Malhan
+
+
+### Chikwendu Mgbechi
