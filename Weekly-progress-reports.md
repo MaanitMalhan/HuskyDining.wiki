@@ -74,3 +74,4 @@ Finalized the fake data and added random netids for each fake student with a def
 
 
 ### Chikwendu Mgbechi
+Started and finalized the front-end of the the reviews page, began work on the backend.
