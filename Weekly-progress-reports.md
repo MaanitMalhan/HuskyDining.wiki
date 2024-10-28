@@ -69,7 +69,7 @@ cleaned up the home page. I added in an image I made which is pretty cool. I fil
 Finalized the fake data and added random netids for each fake student with a default password of 'password'. Can randomly produce fake data of any size. Researched how to implement user authentication using node and express. 
  
 ### Mehreen Khan
-
+Initialized development on the donation page, researched on how to incorporate components for payment/donation options and confirmation elements. 
 
 ### Maanit Malhan
 
