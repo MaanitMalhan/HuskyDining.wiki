@@ -62,6 +62,7 @@ Started populating the fake data. Min 5000 users. Schema Made.
 ## 10/21-10/28
 
 ### Aravind Adusumalli
+cleaned up the home page. I added in an image I made which is pretty cool. I filled out the survey. couldn't find paper 2 feedback.
 
 
 ### Alex Hamilton
