@@ -72,7 +72,7 @@ Finalized the fake data and added random netids for each fake student with a def
 Initialized development on the donation page, researched on how to incorporate components for payment/donation options and confirmation elements. 
 
 ### Maanit Malhan
-
+Finalized the menu page design, looked into authentication page
 
 ### Chikwendu Mgbechi
 Started and finalized the front-end of the the reviews page, began work on the backend.
