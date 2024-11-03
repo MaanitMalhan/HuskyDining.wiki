@@ -75,4 +75,4 @@ Initialized development on the donation page, researched on how to incorporate c
 Finalized the menu page design, looked into authentication page
 
 ### Chikwendu Mgbechi
-Started and finalized the front-end of the the reviews page, began work on the backend.
+Started and finished the front-end of the the reviews page, began work on the backend.
