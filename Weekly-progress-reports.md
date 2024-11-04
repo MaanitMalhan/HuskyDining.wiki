@@ -84,7 +84,7 @@ Started and finished the front-end of the the reviews page, began work on the ba
 worked on front end authorization using JSON web token. will begin integration this week.
 
 ### Alex Hamilton
-
+Added barebone request page. Currently displays the "logged" in user, which is currently the first user in the database, and can request user data from the database and display their information.
  
 ### Mehreen Khan
 Updated donation page, incorporated components for payment/donation options and confirmation elements along with a recipient section; unsure about how to connect fake users. 
