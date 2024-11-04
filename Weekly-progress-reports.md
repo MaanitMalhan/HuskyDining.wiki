@@ -4,7 +4,7 @@ Weekly progress reports for the 2024 Fall semester. Each week, copy-paste the te
 
 
 Template:
-## 9/30-10/7
+## 9/30 - 10/7
 ### Aravind Adusumalli
 Starting the paper. Finishing up the draft and sending feedback. 
 
@@ -21,7 +21,7 @@ Finish the paper and feedback. Emailed ITS asking about the database.
 Finish the paper and feedback. Started learning ReactJS.
 ------------------------------
 
-## 10/8-10/13
+## 10/8 - 10/13
 ### As a team
 We decided to make ReactJS the frontend of our project. 
 
@@ -41,7 +41,7 @@ Created Jira. Assigned work for team members. Then worked on creating some file 
 Researched pros and cons of svelte, did a few refreshers of JavaScript, learned the basics of ReactJS
 
 
-## 10/14-10/21
+## 10/14 - 10/21
 
 ### Aravind Adusumalli
 Get the home page started. Base level implementation of home page. Explain what the application is and features. Started Paper.
@@ -59,7 +59,7 @@ Updated from ITS. I started work on the Menu Page. I looked into webscrapper API
 ### Chikwendu Mgbechi
 Started populating the fake data. Min 5000 users. Schema Made. 
 
-## 10/21-10/28
+## 10/21 - 10/28
 
 ### Aravind Adusumalli
 cleaned up the home page. I added in an image I made which is pretty cool. I filled out the survey. couldn't find paper 2 feedback.
