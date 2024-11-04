@@ -93,3 +93,4 @@ Updated donation page, incorporated components for payment/donation options and 
 
 
 ### Chikwendu Mgbechi
+Finished code for the backend. Need to test front-end and backend together. Need to make a database to store review. Exploring if I could use mongodb for something like this or should just make table in existing database.
