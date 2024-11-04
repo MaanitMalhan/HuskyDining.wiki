@@ -76,3 +76,19 @@ Finalized the menu page design, looked into authentication page
 
 ### Chikwendu Mgbechi
 Started and finished the front-end of the the reviews page, began work on the backend.
+
+## 10/28 - 01/04
+
+### Aravind Adusumalli
+
+
+### Alex Hamilton
+
+ 
+### Mehreen Khan
+Updated donation page, incorporated components for payment/donation options and confirmation elements along with a recipient section; unsure about how to connect fake users. 
+
+### Maanit Malhan
+
+
+### Chikwendu Mgbechi
