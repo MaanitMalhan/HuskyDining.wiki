@@ -19,7 +19,8 @@ Finish the paper and feedback. Emailed ITS asking about the database.
 
 ### Chikwendu Mgbechi
 Finish the paper and feedback. Started learning ReactJS.
-------------------------------
+
+
 
 ## 10/8 - 10/13
 ### As a team
