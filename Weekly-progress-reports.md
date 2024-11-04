@@ -81,7 +81,7 @@ Started and finished the front-end of the the reviews page, began work on the ba
 ## 10/28 - 01/04
 
 ### Aravind Adusumalli
-
+worked on front end authorization using JSON web token. will begin integration this week.
 
 ### Alex Hamilton
 
