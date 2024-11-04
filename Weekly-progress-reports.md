@@ -90,7 +90,7 @@ Added barebone request page. Currently displays the "logged" in user, which is c
 Updated donation page, incorporated components for payment/donation options and confirmation elements along with a recipient section; unsure about how to connect fake users. 
 
 ### Maanit Malhan
-
+Worked on creating JSON web token authorization. Finished auth controller. Looked into implementation and possibly creating another database just for authentication. Fixed github node plugin issue. 
 
 ### Chikwendu Mgbechi
 Finished code for the backend. Need to test front-end and backend together. Need to make a database to store review. Exploring if I could use mongodb for something like this or should just make table in existing database.
