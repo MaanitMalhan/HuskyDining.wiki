@@ -101,6 +101,7 @@ Finished code for the backend. Need to test front-end and backend together. Need
 Worked on front end for flex pass history and points. also got front end of login page working.
 
 ### Alex Hamilton
+Integrated and fixed the reviews API code into the server.js and api.js. Created a schema table for the reviews. Tested the get and post HTTP request API with fake reviews. Will continue to build more HTTP requests for better and more efficient frontend use. Will also look into how to safely return the data of students for the request page.
  
 ### Mehreen Khan
 
