@@ -94,3 +94,6 @@ Worked on creating JSON web token authorization. Finished auth controller. Looke
 
 ### Chikwendu Mgbechi
 Finished code for the backend. Need to test front-end and backend together. Need to make a database to store review. Exploring if I could use mongodb for something like this or should just make table in existing database.
+
+Nov 4-
+Aravind: Worked on front end for flex pass history and points. also got front end of login page working.
