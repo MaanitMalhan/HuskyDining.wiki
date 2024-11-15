@@ -109,3 +109,16 @@ Replaced text input for recipient with a dropdown selection; not able to link da
 ### Maanit Malhan
 Created the database for authentication. Looked into how to link all data together and planned the architecture for the Databases. 
 ### Chikwendu Mgbechi
+
+## 11/12 - 11/18
+
+### Aravind Adusumalli
+
+### Alex Hamilton
+
+### Mehreen Khan
+
+### Maanit Malhan
+Finalized all the schemas for the ledger, authentication and student databases and added and finalized all the request logic. Everything should be ready to connect to the frontend. Need confirmation from Alex that everything is prepped as it should be. 
+
+### Chikwendu Mgbechi
