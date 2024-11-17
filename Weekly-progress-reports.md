@@ -115,6 +115,7 @@ Created the database for authentication. Looked into how to link all data togeth
 ### Aravind Adusumalli
 
 ### Alex Hamilton
+Built a table to handle requests. Added HTTP gets for creating and accepting requests based on # points/flex passes and requester/recipient ID. 
 
 ### Mehreen Khan
 
