@@ -118,6 +118,7 @@ Created the database for authentication. Looked into how to link all data togeth
 Built a table to handle requests. Added HTTP gets for creating and accepting requests based on # points/flex passes and requester/recipient ID. 
 
 ### Mehreen Khan
+Displayed donation history fetched from the backend; used stubbed mock data to populate and display a dynamic donation history, need to connect with backend.
 
 ### Maanit Malhan
 Finalized all the schemas for the ledger, authentication and student databases and added and finalized all the request logic. Everything should be ready to connect to the frontend. Need confirmation from Alex that everything is prepped as it should be. 
