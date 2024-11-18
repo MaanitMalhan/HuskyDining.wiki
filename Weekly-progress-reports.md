@@ -124,3 +124,4 @@ Displayed donation history fetched from the backend; used stubbed mock data to p
 Finalized all the schemas for the ledger, authentication and student databases and added and finalized all the request logic. Everything should be ready to connect to the frontend. Need confirmation from Alex that everything is prepped as it should be. 
 
 ### Chikwendu Mgbechi
+Started working on database/table for reviews. worked a bit on backend.
