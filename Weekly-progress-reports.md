@@ -114,6 +114,8 @@ Created the database for authentication. Looked into how to link all data togeth
 
 ### Aravind Adusumalli
 
+Stubbed front end and it is working as expected. cleaned up front end 
+
 ### Alex Hamilton
 Built a table to handle requests and donations. Added HTTP POST for creating and accepting requests/donations and GET for getting transaction data. Attempting to connect to ledger and auth database to record transactions and only allow logged-in users to create and accept transactions. 
 
