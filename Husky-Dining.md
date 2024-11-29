@@ -8,7 +8,7 @@ Our solution for this problem was simple: Allow for the sharing or donations of 
 
 ## How it Works
 
-###Sharing the points and passes
+### Sharing the points and passes
 The donation page has two parts: the sending part and the receiving part. There are two pages on the website. One is where people can send out open requests, and the other is where people can either fill in a personal request or send it directly to someone they know. The Points or Passes are then credited from one account to another, like a bank transaction. We also keep a digital ledger to ensure people can keep track of who they sent and received the points and passes from. 
 
 ### Menu 
