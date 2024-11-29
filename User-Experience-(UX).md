@@ -1,7 +1,7 @@
 # User Experience (UX) in HuskyDining
 
 ## Overview
-The **HuskyDining** application is designed with user experience (UX) at its core. It prioritizes intuitive navigation, responsive layouts, accessible interfaces, and consistent branding to ensure a seamless, enjoyable, and inclusive experience for all users. This document elaborates on the UX principles implemented in the project and how they contribute to creating a professional and user-friendly application.
+The **HuskyDining** website is designed with user experience (UX) at its core. It prioritizes intuitive navigation, responsive layouts, accessible interfaces, and consistent branding to ensure a seamless, enjoyable, and inclusive experience for all users. This document elaborates on the UX principles implemented in the project and how they contribute to creating a professional and user-friendly application.
 
 ---
 
