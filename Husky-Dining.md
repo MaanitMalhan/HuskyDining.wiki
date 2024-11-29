@@ -13,6 +13,6 @@ The donation page has two parts: the sending part and the receiving part. There 
 
 ### Menu 
 
-###Review 
+### Review 
 
 ### Data management for the currencies and accounts
