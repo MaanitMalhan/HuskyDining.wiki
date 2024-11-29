@@ -39,3 +39,22 @@ The **Flex Pass Donation Page** is the primary focus for front-end stubbing and 
    - Ensures the confirmation message is rendered correctly based on the stubbed response.
 
 By stubbing these features, the **Donation Page** can be fully developed and tested without relying on the back-end components, enabling independent workflows for both front-end and back-end teams.
+
+---
+
+## **Test Coverage**
+### Goals of Testing:
+- Verify that all required UI components are rendered correctly.
+- Simulate and validate user interactions, such as clicking the **Donate** button.
+- Ensure proper display of feedback messages, such as donation confirmations.
+
+### Stubbed Test Cases:
+1. **Page Rendering**:
+   - Ensures that the donation heading and button are displayed correctly.
+
+2. **Button Functionality**:
+   - Verifies that clicking the **Donate** button triggers the donation function.
+
+3. **Feedback Confirmation**:
+   - Ensures that the confirmation message appears after a successful donation.
+
