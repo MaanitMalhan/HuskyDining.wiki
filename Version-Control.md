@@ -31,10 +31,6 @@ Husky Dining employs a developer-centric branching strategy, emphasizing indepen
    - Merge conflicts are resolved collaboratively, with developers working together to ensure a smooth integration process.  
    - Git’s conflict resolution tools help identify conflicting changes and provide mechanisms to reconcile them.
 
-4. **Continuous Integration and Testing:**  
-   - Automated tests are run whenever code is merged into the main branch to verify functionality and catch regressions.  
-   - Any issues identified are addressed promptly to maintain the stability of the main branch.
-
 ## Benefits of Individual Branching
 
 The use of individual branches offers several significant benefits:
