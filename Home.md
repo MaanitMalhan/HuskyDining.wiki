@@ -4,4 +4,6 @@
 HuskyDining allows University of Connecticut students to share their flex passes(which grant access to dining halls) and points(which allow you to buy meals at restaurants around campus). We aim to help fight against food insecurity and give more students access to healthier meals around campus. The website also can show menus at UConn dining halls. It also allows people to leave reviews for the meals available at dining halls that day.
 
 ## Wiki distribution 
-Maanit - Auth/JWT and General overview 
+Maanit
+* General Overview: Word count -- 1072
+* Authentication: Word count -- 973 
