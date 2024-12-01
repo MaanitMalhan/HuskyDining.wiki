@@ -7,3 +7,6 @@ HuskyDining allows University of Connecticut students to share their flex passes
 Maanit
 * General Overview: Word count -- 1072
 * Authentication: Word count -- 973 
+
+Mehreen
+* ReactJS in HuskyDining: Word Count - 927
