@@ -12,5 +12,5 @@ Mehreen
 * ReactJS in HuskyDining: Word Count - 927
 
 Chikwendu
-* Nodejs in HuskyDining: Word Count - 1534
-* Version Control: Word Count -786
+* Nodejs in HuskyDining: Word Count -- 1534
+* Version Control: Word Count -- 786
