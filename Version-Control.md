@@ -11,6 +11,7 @@ Version control systems (VCS) enable teams to track changes, collaborate efficie
 Husky Dining is a web application that provides students with access to dining hall menus, user reviews, and other relevant information. The project team consists of five developers, each responsible for maintaining their own branch. This approach promotes focused development while allowing the main branch to remain stable and production-ready.
 
 The five branches, each maintained by an individual developer, serve the following purposes:
+
 1 **Developer Branches (Individual)**: Each developer works independently on their branch, focusing on specific features, bug fixes, or improvements. This isolation ensures that individual contributions do not interfere with one another, fostering creativity and reducing conflicts.
 
 2 **Main Branch (Production)**: The main branch serves as the stable, production-ready version of the project. Only thoroughly tested and reviewed code from individual branches is merged into this branch, ensuring the highest level of stability and reliability.
