@@ -1,7 +1,7 @@
 
 # **Routing and Navigation in HuskyDining**
 
-Routing and navigation are critical components of our HuskyDining application, ensuring users can seamlessly move between different parts of the platform. Both the frontend (ReactJS) and backend (Node.js/Express) have been designed to handle routing efficiently, enabling dynamic content rendering and secure API management.
+Routing and navigation are critical components of our HuskyDining application, ensuring users can seamlessly move between different parts of the platform. Both the frontend (ReactJS) and backend (Node.js/Express) have been designed to handle routing efficiently, enabling dynamic content rendering and secure API management. 
 
 ---
 
@@ -99,6 +99,17 @@ The backend, built with Node.js and Express, provides RESTful APIs for the front
 ### **2.1 RESTful API Design**
 Routes in `app.js` handle different HTTP methods (GET, POST, PUT, DELETE) to perform CRUD operations.
 
+Each method serves a distinct purpose in managing resources:
+
+> * GET: retrieves data from the server.
+     - In our app we used this to fetch a list of students or a specific student's details
+  * POST: adds new resources to the server.
+     - In our app we used this to add a new student to the database
+  * PUT: updates existing resources.
+     - In our app we used this to modify the points or flex passes for a student
+  * DELETE: removes resources from the server.
+     - In our app we used this to delete a student record based on their `peoplesoft` ID
+
 #### **Examples of API Endpoints**
 1. **Retrieve All Students**
    ```javascript
@@ -153,8 +164,6 @@ Middleware functions are integrated into the routing process to handle tasks lik
 2. **Parameterized Queries:**  
    Dynamic routes like `/menu/:diningHallId` could be matched to retrieve menus for specific dining halls.
 
-3. **Rate Limiting:**  
-   Protect the server from abuse by limiting the number of requests per user within a time frame using middleware like `express-rate-limit`.
 
 ---
 
