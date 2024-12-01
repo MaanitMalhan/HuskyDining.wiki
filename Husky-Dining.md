@@ -39,7 +39,7 @@ Real-time updates: Menus are updated every day, ensuring students have accurate 
 
 Filtering options: Students can filter menu items based on dietary preferences (e.g., vegan, gluten-free, halal).
 
-Crowdsourced ratings: A rating system allows students to leave feedback on specific dishes, helping others make informed choices about their meals. It also helps the kitchen staff make whats popular and try out new dishes. 
+Crowdsourced ratings: A rating system allows students to leave feedback on specific dishes, helping others make informed choices about their meals. It also helps the kitchen staff make what's popular and try out new dishes. 
 
 ### Review and Feedback Mechanism
 To further enhance the dining experience, our platform integrates a review system where students can rate and provide feedback on their dining experiences. This feedback serves multiple purposes:
@@ -50,11 +50,35 @@ Improving accountability: Dining hall staff can use aggregated feedback to ident
 
 Informing future decisions: The platform’s database of reviews helps students decide where to eat, reducing dissatisfaction and meal waste.
 
-### Sharing the points and passes
-The donation page has two parts: the sending part and the receiving part. There are two pages on the website. One is where people can send out open requests, and the other is where people can either fill in a personal request or send it directly to someone they know. The Points or Passes are then credited from one account to another, like a bank transaction. We also keep a digital ledger to ensure people can keep track of who they sent and received the points and passes from. 
+## Implementation and Data Management
+To ensure the smooth functioning of the platform, proper data management practices are essential. Here’s how we plan to handle the technical aspects:
 
-### Menu 
+### Digital Ledger for Transactions
+Every transaction involving meal points or flex passes is logged in a digital ledger. This ledger records:
 
-### Review 
+The sender and receiver of the transaction.
+The amount transferred.
+The date and time of the transaction.
+This system ensures transparency and allows students to track their activity easily.
 
-### Data management for the currencies and accounts
+### Secure Account Management
+The platform integrates seamlessly with students’ dining accounts. We prioritize data security by implementing measures such as:
+
+Encryption: Sensitive data is encrypted to protect against breaches.
+Authentication: Multi-factor authentication (MFA) ensures only authorized users can access accounts.
+
+### Scalability and Performance
+Our platform is designed to handle high volumes of users, ensuring smooth performance even during peak times (e.g., end-of-semester rushes). As the user base grows, the system can scale to accommodate increased demand.
+
+## Benefits and Impact
+Our project delivers several key benefits to the UConn community:
+
+Increased accessibility: Commuters gain better access to meals, reducing the financial burden and improving their campus experience.
+Resource optimization: Unused meal points and passes are redirected to students who need them, minimizing waste.
+Improved satisfaction: Features like the menu system and review platform make dining more enjoyable and user-focused.
+Stronger community: By facilitating resource sharing and social connections, the platform fosters a sense of collaboration and mutual support among students.
+
+In the long term, this project has the potential to serve as a model for other universities, demonstrating how technology can enhance dining systems and campus life.
+
+## Conclusion
+The dining system is a vital part of the student experience, yet it often fails to meet the needs of all students. By addressing inefficiencies, promoting transparency, and fostering communication between diners and the kitchen, our platform provides a comprehensive solution to these challenges. Our goal is to create a system that not only meets the immediate needs of students but also lays the groundwork for a more inclusive and sustainable dining experience at UConn.
