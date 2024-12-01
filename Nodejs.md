@@ -31,6 +31,7 @@ Node.js applications are built using modules, which encapsulate specific functio
 ## 3. Node.js Implementation in HuskyDining
 
 ### a. API Development with Express
+Express.js, a minimalist web application framework for Node.js, was used to build RESTful APIs for HuskyDining. These APIs handle user requests such as retrieving menus, submitting reviews, and managing user authentication.
 
 ```
 const express = require('express');  
