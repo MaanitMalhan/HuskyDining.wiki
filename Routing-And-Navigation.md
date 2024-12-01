@@ -103,11 +103,11 @@ Each method serves a distinct purpose in managing resources:
 
 > * GET: retrieves data from the server.
      - In our app we used this to fetch a list of students or a specific student's details
-  * POST: adds new resources to the server.
+>   * POST: adds new resources to the server.
      - In our app we used this to add a new student to the database
-  * PUT: updates existing resources.
+>   * PUT: updates existing resources.
      - In our app we used this to modify the points or flex passes for a student
-  * DELETE: removes resources from the server.
+>   * DELETE: removes resources from the server.
      - In our app we used this to delete a student record based on their `peoplesoft` ID
 
 #### **Examples of API Endpoints**
