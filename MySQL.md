@@ -42,6 +42,24 @@ In this project, MySQL serves as the primary database system for managing user d
 # User Data
 User data consists of First Name, Last Name, PeopleSoft (ID), NetID (unique login username), Flex Passes, and Points. Flex passes and points are a form of currency that can be used to purchase food. Flex passes can be used to give access to dining halls for people without a Meal Plan and small meal bundles at Cafes and Fast Food. Points are an alternative currency that cane be used at cafes and certain retail stores. 
 
+```sql
+CREATE TABLE IF NOT EXISTS students (
+    peoplesoft INT NOT NULL AUTO_INCREMENT,
+    netid VARCHAR(255) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    name VARCHAR(255) NOT NULL,
+    points INT DEFAULT 0,
+    flex_passes INT DEFAULT 0,
+    PRIMARY KEY (peoplesoft)
+);
+```
+## Structure
+- **peoplesoft:** Auto-incremented primary key for
+- **netid:** unique login ID
+- **password:** password of user (not hashed due to testing purposes)
+- **name:** full name of student
+- **points and flex_passes:** virtual currency, defaulting to 0
+
 ## Fake Data Generation
 We first needed to have a large amount of fake data of students to be able to test the functionality of the Web App. We used a simple script coded in Python to generate this data using a JSON of first and last names found at https://github.com/dominictarr/random-name/tree/master. 
 
