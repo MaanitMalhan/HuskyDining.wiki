@@ -37,13 +37,13 @@ MySQL is a popular open-source relational database management system (RDBMS) tha
 
 
 ## How we are utilizing MySQL
-In this project, MySQL serves as the primary database system for managing user data, dining hall reviews, and JWT-based authentication. These functionalities are organized across separate databases, each containing the required tables and schemas to their specific purposes.
+In this project, MySQL serves as the primary database system for managing user data, dining hall reviews, and JWT-based authentication. These functionalities are organized across separate databases, each containing the required tables and schemas for their specific purposes.
 
-## User Data
-User data consists of First Name, Last Name, PeopleSoft (ID), NetID (unique login username), Flex Passes, and Points. Flex passes and points are a form of currency that can be used to purchase food. Flex passes can be used to give access to dining halls for people without a Meal Plan and small meal bundles at Cafes and Fast Food. Points is an alternative currency which cane be used at cafes and certain retail stores. 
+# User Data
+User data consists of First Name, Last Name, PeopleSoft (ID), NetID (unique login username), Flex Passes, and Points. Flex passes and points are a form of currency that can be used to purchase food. Flex passes can be used to give access to dining halls for people without a Meal Plan and small meal bundles at Cafes and Fast Food. Points are an alternative currency that cane be used at cafes and certain retail stores. 
 
-### Fake Data Generation
-We first needed to have a large amount of fake data of students to be able to test the functionality of the Web App. We used a simple script coded in python to generate this data using a json of first and last names found at https://github.com/dominictarr/random-name/tree/master. 
+## Fake Data Generation
+We first needed to have a large amount of fake data of students to be able to test the functionality of the Web App. We used a simple script coded in Python to generate this data using a JSON of first and last names found at https://github.com/dominictarr/random-name/tree/master. 
 
 **Key Features:**
 1. Data Sources: JSON files containing first and last names are used as input for generating realistic student names. This approach allows for dynamic name combinations, resulting in a diverse dataset that mirrors actual user scenarios.
@@ -89,10 +89,10 @@ for _ in range(n):
 ```
 We begin by selecting a random first name and last name from the JSON files and concatenating them to form a full name. Next, a unique netid is generated using the first two letters of the first name, the first letter of the last name, and a random five-digit number (between 10000 and 99999). This netid is checked if an existing set to ensure it is unique. If the generated netid already exists, the process repeats until a unique netid is created. Once validated, the netid, full name, and initial data values are added to a batch for insertion. Finally, all changes are committed to the database in a single transaction. This script efficiently creates a large dataset, ensuring the database is well-populated and capable of extensively testing for safe and optimized data operations.
 
-### Transaction System
+# Transaction System
 The Transaction System enables users to exchange resources (points or flex passes). This is implemented with a SQL schema design, API endpoints, and validation checks.
 
-#### SQL Schema
+## SQL Schema
 ```sql
 CREATE TABLE IF NOT EXISTS requests (
     id INT NOT NULL AUTO_INCREMENT,
@@ -109,7 +109,7 @@ CREATE TABLE IF NOT EXISTS requests (
 );
 ```
 
-#### Structure
+## Structure
 - **id:** Auto-incremented primary key for uniquely identifying each transaction.
 - **requester_id and recipient_id:** Represent the users involved in the transaction. These are linked to the students table using foreign keys to maintain data consistency.
 - **transaction_type and request_type**: 
@@ -120,7 +120,7 @@ CREATE TABLE IF NOT EXISTS requests (
 - **status:** Tracks the transaction's progress (pending, accepted, denied). 
 - **created_at:** Automatically records when the transaction was created, useful for auditing and analytics.
 
-#### API Calls
+## API Calls
 
 ```javascript
 export async function createTransaction(requesterId, recipientId, transactionType, requestType, amount) {
@@ -228,7 +228,7 @@ export async function acceptTransaction(requestId) {
 - Performs the required updates to the database based on transaction type (donate or request).
 - Updates the status of the transaction to accepted.
 
-### API Worlflow
+## API Worlflow
 The API facilitates creating and accepting transactions, ensuring secure and efficient operations.
 
 **Creating a Transaction**
