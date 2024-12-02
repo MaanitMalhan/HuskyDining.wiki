@@ -9,8 +9,8 @@ Maanit
 * Authentication: Word count -- 973 
 
 Mehreen
-* ReactJS in HuskyDining: Word Count - 927
-* Routing and Navigation: Word Count - 
+* ReactJS in HuskyDining: Word Count - 943
+* Routing and Navigation: Word Count - 980
 * Error Handling: Word Count - 
 
 Chikwendu
