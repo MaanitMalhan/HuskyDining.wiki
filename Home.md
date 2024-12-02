@@ -16,3 +16,7 @@ Mehreen
 Chikwendu
 * Nodejs in HuskyDining: Word Count -- 1534
 * Version Control: Word Count -- 786
+
+Alexander
+* MySQL : 1990 words
+* Express : 137 words
