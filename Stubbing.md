@@ -48,16 +48,70 @@ By stubbing these features, the **Donation Page** can be fully developed and tes
 - Simulate and validate user interactions, such as clicking the **Donate** button.
 - Ensure proper display of feedback messages, such as donation confirmations.
 
-### Stubbed Test Cases:
-1. **Page Rendering**:
-   - Ensures that the donation heading and button are displayed correctly.
+---
 
-2. **Button Functionality**:
-   - Verifies that clicking the **Donate** button triggers the donation function.
+### **Stubbed Test Cases**
 
-3. **Feedback Confirmation**:
-   - Ensures that the confirmation message appears after a successful donation.
+#### 1. **Page Rendering**
+This test ensures that the donation heading and button are displayed correctly.
 
+**Code Reference**:
+```javascript
+test('renders donation page correctly', () => {
+  render(
+    <AuthProvider>
+      <Donation confirmationMessage="Thank you for your donation!" />
+    </AuthProvider>
+  );
 
+  // Check that the donation page text and button render correctly
+  expect(screen.getByText('Donate Flex Passes')).toBeInTheDocument();
+  expect(screen.getByRole('button', { name: /donate/i })).toBeInTheDocument();
+});
+```
 
+### **Button Functionality**
+- Verifies that clicking the **Donate** button triggers the donation function.
 
+#### **Test Description**
+This test ensures that the `Donate` button, when clicked, correctly calls the mock donation function. It validates that the user interaction results in the expected behavior.
+
+#### **Code Reference**
+```javascript
+test('calls the donate function when Donate button is clicked', () => {
+  render(
+    <AuthProvider>
+      <Donation confirmationMessage="Thank you for your donation!" />
+    </AuthProvider>
+  );
+
+  // Simulate a button click
+  fireEvent.click(screen.getByRole('button', { name: /donate/i }));
+
+  // Verify that the donation function was called once
+  expect(mockDonateFlexPass).toHaveBeenCalledTimes(1);
+});
+```
+
+### **Feedback Confirmation**
+- Ensures that the confirmation message appears after a successful donation.
+
+#### **Test Description**
+This test verifies that a confirmation message is displayed to the user after clicking the **Donate** button. The message provides feedback about the successful donation, ensuring a seamless user experience.
+
+#### **Code Reference**
+```javascript
+test('displays confirmation message after donation', () => {
+  render(
+    <AuthProvider>
+      <Donation confirmationMessage="Thank you for your donation!" />
+    </AuthProvider>
+  );
+
+  // Simulate a button click
+  fireEvent.click(screen.getByRole('button', { name: /donate/i }));
+
+  // Verify the confirmation message is displayed
+  expect(screen.getByTestId('confirmation-message')).toHaveTextContent('Thank you for your donation!');
+});
+```
