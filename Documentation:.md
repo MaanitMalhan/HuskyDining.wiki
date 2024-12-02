@@ -9,5 +9,7 @@
 
 # Alexander
 
-### MySQL : 
-### Express : 
+### MySQL : 1990 words
+### Express : 137 words
+
+### Total = 2127
