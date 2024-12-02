@@ -3,7 +3,7 @@
 ## **Overview**
 This documentation outlines the testing of the **Flex Pass Donation Page**. The goal is to provide a robust, user-friendly interface for donating flex passes while ensuring the front-end and back-end components can be developed and tested independently.
 
-The project focuses on:
+This documentation focuses on:
 1. Simulating API interactions through front-end stubbing.
 2. Isolating front-end logic to validate user interactions without relying on back-end services.
 3. Supporting a modular workflow where front-end and back-end teams can work simultaneously without blocking each other.
@@ -57,4 +57,7 @@ By stubbing these features, the **Donation Page** can be fully developed and tes
 
 3. **Feedback Confirmation**:
    - Ensures that the confirmation message appears after a successful donation.
+
+
+###Code
 
