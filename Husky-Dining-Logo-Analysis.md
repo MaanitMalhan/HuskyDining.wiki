@@ -44,15 +44,11 @@ The **Husky Dining logo** is a thoughtful visual identity that embodies both **U
 ### 4. Professionalism and Credibility
 - A polished logo conveys **quality and reliability**, reinforcing confidence in Husky Dining’s services.
 
----
-
-## Enhancing Marketing and Communication
-
-1. **Unified Messaging**:
+### 5. **Unified Messaging**:
    - The logo ensures every message—whether digital or physical—is **immediately recognizable** as part of Husky Dining.
    - Avoids confusion and strengthens brand identity.
 
-2. **Appeal to External Audiences**:
+### 6. **Appeal to External Audiences**:
    - For visitors and prospective students, the logo highlights UConn’s organizational cohesion and quality standards.
 
 ---
