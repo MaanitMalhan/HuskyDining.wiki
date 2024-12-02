@@ -308,9 +308,9 @@ Request:
 }
 ```
 
-## Project Significance
+## Significance
 
-The HuskyDining WebApp demonstrates best practices in web development:
+This project demonstrates best practices in:
 
 1. Scalability:
     - Fake data generation ensures the app performs well under heavy loads.
