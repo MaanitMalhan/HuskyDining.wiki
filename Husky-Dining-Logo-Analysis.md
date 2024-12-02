@@ -1,4 +1,3 @@
-# Husky Dining Logo Analysis
 
 ## Logo Design and Style
 
