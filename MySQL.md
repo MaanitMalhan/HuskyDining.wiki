@@ -326,25 +326,9 @@ Request:
 }
 ```
 
-## Significance
-
-This project demonstrates best practices in:
-
-1. Scalability:
-    - Fake data generation ensures the app performs well under heavy loads.
-    - Efficient database queries minimize latency.
-
-2. Robustness:
-    - Comprehensive validation checks prevent unauthorized or invalid transactions.
-    - The use of enums and constraints enforces strict data integrity.
-
-3. User Experience:
-    - The clear separation of concerns (e.g., creating vs. accepting transactions) simplifies the user interface.
-    - Real-time status updates improve transparency and trust.
-
-4. Extensibility:
-    - The system can be extended to support additional transaction types or new resources.
-    - Modular API design facilitates future enhancements.
+### To-do/enhancements
+- Implment a ledger to keep track of all transactions and remove processed transactions to improve performance.
+- Only allow logged in users using JWT to create and accept transactions matching the requester ID
 
 ## Reviews
 
@@ -472,6 +456,24 @@ CREATE TABLE IF NOT EXISTS reviews (
 - Add fields for photo uploads (e.g., users can attach photos of meals).
 - Allow users to "like" or "dislike" specific reviews for better community interaction.
 
-
-
 ## JWT authentication
+
+## Significance
+
+This project demonstrates best practices in:
+
+1. Scalability:
+    - Fake data generation ensures the app performs well under heavy loads.
+    - Efficient database queries minimize latency.
+
+2. Robustness:
+    - Comprehensive validation checks prevent unauthorized or invalid transactions.
+    - The use of enums and constraints enforces strict data integrity.
+
+3. User Experience:
+    - The clear separation of concerns (e.g., creating vs. accepting transactions) simplifies the user interface.
+    - Real-time status updates improve transparency and trust.
+
+4. Extensibility:
+    - The system can be extended to support additional transaction types or new resources.
+    - Modular API design facilitates future enhancements.
