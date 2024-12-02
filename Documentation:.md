@@ -6,10 +6,3 @@
 ### HuskyDining Image: 257 words
 
 ## Total= 2159 words
-
-# Alexander
-
-### MySQL : 1990 words
-### Express : 137 words
-
-### Total = 2127
