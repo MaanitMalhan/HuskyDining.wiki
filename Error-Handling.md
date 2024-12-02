@@ -89,6 +89,23 @@ The HuskyDining frontend, built with ReactJS, complements backend error handling
 
 * The fetch API provides the flexibility to manage success and failure scenarios, updating the UI accordingly.
 
+- Both `SignUp.js` and `Login.js` handle errors during form submission when interacting with the backend. 
+
+- The Request.js file demonstrates robust error handling when fetching user data
+
+## **3.1. General Frontend Practices**
+
+1. Display user-friendly errors:
+* Errors are shown as alerts, modals, or inline messages to help users understand the issue.
+   - Example: "Invalid email or password" during login.
+
+2. Fallback UI
+* Components display fallback messages when data cannot be loaded.
+   - Example: "Unable to load user data. Please try again later."
+
+3. Logging for Developers:
+* Console logs capture detailed error information to support debugging.
+
 
 
 ## **4. Conclusion**
