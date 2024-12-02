@@ -87,7 +87,7 @@ for _ in range(n):
     
     mycursor.executemany(query, val)
 ```
-We first get a random first name and last name from the jsons and concatenate them. Then we generate a random netid using the first 2 letters of the first name and the first letter of the last name for the string part. We then generate a random number from 1000 to 9999, concatenate it, and check if it exists within the set. If so, generate a new number. If not, break the loop and append the netid. Then commit all the changes to the databse. This simple script allows us to generate any size of data. Having this amount of data ensures our edits and reading of the database is safe and optimal. 
+We begin by selecting a random first name and last name from the JSON files and concatenating them to form a full name. Next, a unique netid is generated using the first two letters of the first name, the first letter of the last name, and a random five-digit number (between 10000 and 99999). This netid is checked if an existing set to ensure it is unique. If the generated netid already exists, the process repeats until a unique netid is created. Once validated, the netid, full name, and initial data values are added to a batch for insertion. Finally, all changes are committed to the database in a single transaction. This script efficiently creates a large dataset, ensuring the database is well-populated and capable of extensively testing for safe and optimized data operations.
 
 ### Transaction System
 The Transaction System enables users to exchange resources (points or flex passes). This is implemented with a SQL schema design, API endpoints, and validation checks.
