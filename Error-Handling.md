@@ -110,6 +110,6 @@ The HuskyDining frontend, built with ReactJS, complements backend error handling
 
 ## **4. Conclusion**
 
-Error handling is a key component of HuskyDining's reliability and user satisfaction. By implementing strategies across the frontend and backend, the application ensures stability, security, and a smooth user experience. Continuous enhancements to error-handling mechanisms will further solidify HuskyDining as a dependable platform for UConn students.
+Error handling is a key component of HuskyDining's reliability and user satisfaction. By implementing strategies across the frontend and backend, the application ensures stability, security, and a smooth user experience. On the frontend, user-friendly error messages and fallback UI elements enhance the experience by guiding users through issues. By integrating centralized middleware and route-specific error logic in the backend, the system provides consistent and meaningful responses to users while providing developers with detailed logs for debugging.
 
 ---
