@@ -1,5 +1,5 @@
 
-## Logo Design and Style
+# Logo Design and Style
 
 <img width="1159" alt="Screenshot 2024-12-01 at 7 58 01 PM" src="https://github.com/user-attachments/assets/864dbb0a-64e9-4397-ae9c-4f206d18f34d">
 
@@ -27,7 +27,7 @@ The **Husky Dining logo** is a thoughtful visual identity that embodies both **U
 
 ---
 
-## Importance of a Common Image for Branding
+# Importance of a Common Image for Branding
 
 ### 1. Consistency Across Platforms
 - The logo serves as a **visual anchor**, appearing across websites, social media, signage, and promotional materials.
