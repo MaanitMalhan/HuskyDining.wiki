@@ -246,7 +246,7 @@ export async function acceptTransaction(requestId) {
 - Performs the required updates to the database based on transaction type (donate or request).
 - Updates the status of the transaction to accepted.
 
-## API Worlflow
+## API Workflow
 The API facilitates creating and accepting transactions, ensuring secure and efficient operations.
 
 **Creating a Transaction**
@@ -254,7 +254,7 @@ The API facilitates creating and accepting transactions, ensuring secure and eff
 The createTransaction function handles user-initiated requests to exchange resources. Key steps include:
 
 1. Validation:
-    - Verifies that the requester and recipient exist in the students table.
+    - Verifies that the requester and recipient exist in the student's table.
     - Checks that the requester has sufficient resources (points or flex passes) for the transaction.
 2. Insertion:
     - If validation passes, the transaction details are inserted into the requests table with a default status of "pending."
@@ -327,8 +327,8 @@ Request:
 ```
 
 ### To-do/enhancements
-- Implment a ledger to keep track of all transactions and remove processed transactions to improve performance.
-- Only allow logged in users using JWT to create and accept transactions matching the requester ID
+- Record to the ledger to keep track of all transactions and remove processed transactions to improve performance.
+- Only allow logged-in users using JWT to create and accept transactions matching the requester ID
 
 ## Reviews
 
