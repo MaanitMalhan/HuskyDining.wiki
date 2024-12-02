@@ -11,7 +11,7 @@ Maanit
 Mehreen
 * ReactJS in HuskyDining: Word Count - 943
 * Routing and Navigation: Word Count - 980
-* Error Handling: Word Count - 
+* Error Handling: Word Count - 683
 
 Chikwendu
 * Nodejs in HuskyDining: Word Count -- 1534
