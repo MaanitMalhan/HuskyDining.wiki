@@ -84,7 +84,7 @@ ReactJS is a declarative JavaScript library that focuses on building user interf
 ---
 
 
-## 3. How We Used ReactJS in HuskyDining
+## 4. How We Used ReactJS in HuskyDining
 ### a. Development Workflow
 
 The frontend leverages Create React App as shown in our Home page and `README.md`
@@ -130,7 +130,7 @@ We used React's Context API to manage global states such as user authentication:
 ---
 
 
-## 4. ReactJS Advantages for HuskyDining
+## 5. ReactJS Advantages for HuskyDining
 ReactJS provided several advantages that made it ideal for this project:
 - **Performance**:
   - The Virtual DOM ensured high responsiveness even with dynamic data updates.
@@ -141,7 +141,7 @@ ReactJS provided several advantages that made it ideal for this project:
 - **Developer Efficiency**:
   - Features like hot reloading and extensive documentation accelerated development.
 
-## 5. Challenges and Solutions
+## 6. Challenges and Solutions
 - **Challenge**: Protecting routes for authenticated users.
   - **Solution**: Implemented `PrivateRoute.js` to restrict access to authenticated users.
 - **Challenge**: Fetching and displaying large amounts of data (e.g., menus).
@@ -149,5 +149,5 @@ ReactJS provided several advantages that made it ideal for this project:
 - **Challenge**: Ensuring seamless navigation.
   - **Solution**: Used React Router for dynamic routing and navigation.
 
-## 6. Conclusion
+## 7. Conclusion
 ReactJS played a critical role for building our HuskyDining application. Its component-based architecture, high performance, and flexibility allowed us to create a responsive and user-friendly interface that met our project requirements effectively. React’s ability to simplify complex state management and its seamless integration with backend services made it the perfect choice for our project.
