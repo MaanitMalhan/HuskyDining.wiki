@@ -25,50 +25,26 @@ ReactJS was selected as the primary frontend library for the HuskyDining applica
 
 ## 2. Alternatives to ReactJS
 While ReactJS was ultimately selected, we explored other frontend frameworks and libraries to ensure we made an informed decision. Below is a discussion of the main alternatives:
-
-> 1. Vue.js
-
-> Pros:
-
-> Easy to learn with a gentle learning curve.
-
-> Lightweight and optimized for small to medium-sized applications.
-
-> Provides a flexible and reactive data-binding system.
-
-> Cons:
-
-> Smaller community compared to ReactJS.
-
-> Limited scalability for larger projects.
-
-> Why Not Chosen: While Vue.js is excellent for smaller projects, we felt it lacked the ecosystem and scalability needed for HuskyDining.
-
-> 2. 
-
-> Cons:
-
-> Steeper learning curve compared to ReactJS.
-
-> Heavier and slower in smaller applications.
-
-> Why Not Chosen: Although Angular is powerful, its steep learning curve and overhead made it less suitable for our project timeline and goals.
-
-> 3. Svelte
-
-> Pros:
-
-> Extremely lightweight with no virtual DOM overhead.
-
-> Faster build times and optimized performance.
-
-> Simpler syntax, leading to cleaner code.
-
-> Cons:
-
-> Smaller community and ecosystem.
-> Limited tooling and third-party libraries.
-> Why Not Chosen: Svelte’s limited ecosystem and lack of maturity compared to ReactJS made it a less viable choice for our project.
+> 
+> 1. **Vue.js**
+> * **Pros:**
+>   - Easy to learn with a gentle learning curve.
+>   - Lightweight and optimized for small to medium-sized applications.
+>   - Provides a flexible and reactive data-binding system.
+> * **Cons:**
+>   - Smaller community compared to ReactJS.
+>   - Limited scalability for larger projects.
+> * **Why Not Chosen:** While Vue.js is excellent for smaller projects, we felt it lacked the ecosystem and scalability needed for HuskyDining.
+> 
+>  2. **Svelte**
+> * **Pros:**
+>   - Extremely lightweight with no virtual DOM overhead.
+>   - Faster build times and optimized performance.
+>   - Simpler syntax, leading to cleaner code.
+> * **Cons:**
+>   - Smaller community and ecosystem.
+>   - Limited tooling and third-party libraries.
+> * **Why Not Chosen:** Svelte’s limited ecosystem and lack of maturity compared to ReactJS made it a less viable choice for our project.
 
 - Methodologies Explored: 
 
@@ -86,9 +62,7 @@ In addition to comparing frameworks, we evaluated popular development methodolog
 Key Takeaways:
 
 ReactJS struck the best balance between performance, learning curve, and ecosystem.
-Vue.js was considered but lacked the scalability and ecosystem support needed for a growing project like HuskyDining.
-Svelte offered great performance but lacked the maturity and tools required for a robust project.
-
+In addition to the technical factors considered in the matrix, the comfort level of the team with JavaScript, HTML, and CSS was also taken into account. The team had a high level of comfort with JavaScript across all frameworks, which made ReactJS a viable option. 
 By conducting this thorough evaluation and a team vote, we concluded that ReactJS would be the most effective choice for building the frontend of HuskyDining.
 
 ## 3. How ReactJS Works
