@@ -3,7 +3,9 @@
 ## Introduction to ReactJS
 ReactJS is a popular JavaScript library for building user interfaces. It simplifies the development of scalable and interactive web applications by focusing on creating reusable UI components.  In the HuskyDining project, ReactJS served as the backbone of our frontend development, enabling us to create a responsive, dynamic, and user-friendly application.
 
+
 ## 1. Why We Chose ReactJS
+After researching and comparing multiple frontend frameworks, our team evaluated the pros and cons of each option. We analyzed frameworks and different development methodologies such as Agile, Scrum,  Behavior-Driven Development (BDD), Svelte, Vue.js, and Waterfall methodology. Finally, we conducted a team vote using Microsoft Forms, where all members chose ReactJS as the preferred framework for the HuskyDining project.
 ReactJS was selected as the primary frontend library for the HuskyDining application because of its numerous advantages:
 - **Component-Based Architecture**:
   - React promotes modularity by breaking the UI into encapsulated components.
@@ -17,11 +19,79 @@ ReactJS was selected as the primary frontend library for the HuskyDining applica
   - The React ecosystem oncludes extensive third-party libraries and tools for routing, state management, and styling.
   - In our application for example, we integrated React Router, context API, fetch API, and other third-party libraries.
 - **Active Community Support**:
-  - ReactJS's extensice community provides numerous tutorials, examples, and solutions to common issues. This support greatly sped up out development and troubleshooting processes.
+  - ReactJS's extensice community provides numerous tutorials, examples, and solutions to common issues. This support greatly sped up our development and troubleshooting processes.
 
 ---
 
-## 2. How ReactJS Works
+## 2. Alternatives to ReactJS
+While ReactJS was ultimately selected, we explored other frontend frameworks and libraries to ensure we made an informed decision. Below is a discussion of the main alternatives:
+
+> 1. Vue.js
+
+> Pros:
+
+> Easy to learn with a gentle learning curve.
+
+> Lightweight and optimized for small to medium-sized applications.
+
+> Provides a flexible and reactive data-binding system.
+
+> Cons:
+
+> Smaller community compared to ReactJS.
+
+> Limited scalability for larger projects.
+
+> Why Not Chosen: While Vue.js is excellent for smaller projects, we felt it lacked the ecosystem and scalability needed for HuskyDining.
+
+> 2. 
+
+> Cons:
+
+> Steeper learning curve compared to ReactJS.
+
+> Heavier and slower in smaller applications.
+
+> Why Not Chosen: Although Angular is powerful, its steep learning curve and overhead made it less suitable for our project timeline and goals.
+
+> 3. Svelte
+
+> Pros:
+
+> Extremely lightweight with no virtual DOM overhead.
+
+> Faster build times and optimized performance.
+
+> Simpler syntax, leading to cleaner code.
+
+> Cons:
+
+> Smaller community and ecosystem.
+> Limited tooling and third-party libraries.
+> Why Not Chosen: Svelte’s limited ecosystem and lack of maturity compared to ReactJS made it a less viable choice for our project.
+
+- Methodologies Explored: 
+
+In addition to comparing frameworks, we evaluated popular development methodologies to determine the best approach for project execution:
+
+> Scrum: Allowed for iterative development, flexibility, and frequent feedback, which aligned with our evolving project goals.
+
+> Agile: Emphasized collaboration, adaptability, and rapid delivery of functional components.
+
+> Waterfall: While systematic, its rigid structure was unsuitable for the dynamic requirements of HuskyDining.
+
+> Behavior-Driven Development (BDD): Helped improve clarity and alignment with user needs through well-defined test scenarios.
+
+
+Key Takeaways:
+
+ReactJS struck the best balance between performance, learning curve, and ecosystem.
+Vue.js was considered but lacked the scalability and ecosystem support needed for a growing project like HuskyDining.
+Svelte offered great performance but lacked the maturity and tools required for a robust project.
+
+By conducting this thorough evaluation and a team vote, we concluded that ReactJS would be the most effective choice for building the frontend of HuskyDining.
+
+## 3. How ReactJS Works
 ReactJS is a declarative JavaScript library that focuses on building user interfaces. Its key features include:
 - **JSX**:
   - A syntax extension that allows developers to write HTML-like code directly within JavaScript.
@@ -42,6 +112,7 @@ ReactJS is a declarative JavaScript library that focuses on building user interf
 
 ## 3. How We Used ReactJS in HuskyDining
 ### a. Development Workflow
+
 The frontend leverages Create React App as shown in our Home page and `README.md`
     - Scripts:
         - `npm install` to install all the dependencies listed in `package.json` which are required for our project; download and set up packages like `react`, `react-router-dom`.
