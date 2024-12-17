@@ -1,13 +1,13 @@
 * [Home](https://github.com/MaanitMalhan/HuskyDining/wiki#welcome-to-the-huskydining-wiki)
-* How it Works
-* ExpressJS
-* MySQL
-* ReactJS
-* NodeJS
-* Version Control
-* User Experience(UX)
-* Authentication System
-* Routing and Navigation System
-* Stubbing
-* Error Handling
-* Weekly Reports
+* [How it Works/How it came to be](https://github.com/MaanitMalhan/HuskyDining/wiki/Husky-Dining#general-overview)
+* [ExpressJS](https://github.com/MaanitMalhan/HuskyDining/wiki/Express#express)
+* [MySQL](https://github.com/MaanitMalhan/HuskyDining/wiki/MySQL#mysql)
+* [ReactJS](https://github.com/MaanitMalhan/HuskyDining/wiki/ReactJS)
+* [NodeJS](https://github.com/MaanitMalhan/HuskyDining/wiki/Nodejs#introduction-to-nodejs)
+* [Version Control](https://github.com/MaanitMalhan/HuskyDining/wiki/Version-Control#version-control)
+* [User Experience(UX)](https://github.com/MaanitMalhan/HuskyDining/wiki/User-Experience-(UX)#user-experience-ux-in-huskydining)
+* [Authentication System](https://github.com/MaanitMalhan/HuskyDining/wiki/Authentication-System#authentication-system)
+* [Routing and Navigation System](https://github.com/MaanitMalhan/HuskyDining/wiki/Routing-And-Navigation#routing-and-navigation-in-huskydining)
+* [Stubbing](https://github.com/MaanitMalhan/HuskyDining/wiki/Stubbing#stubbing)
+* [Error Handling](https://github.com/MaanitMalhan/HuskyDining/wiki/Error-Handling#error-handling-in-huskydining)
+* [Weekly Reports](https://github.com/MaanitMalhan/HuskyDining/wiki/Weekly-progress-reports#team-13---flexpass-progress-reports)
