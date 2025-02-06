@@ -127,3 +127,17 @@ Finalized all the schemas for the ledger, authentication and student databases a
 
 ### Chikwendu Mgbechi
 Started working on database/table for reviews. worked a bit on backend.
+
+## 1/29 - 2/5
+
+### Aravind Adusumalli
+
+
+### Alex Hamilton
+
+### Mehreen Khan
+
+### Maanit Malhan
+Merged the code bases went though the code. Started working on adding content to the landing page.
+
+### Chikwendu Mgbechi
