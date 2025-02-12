@@ -148,6 +148,7 @@ Merged the code bases went though the code. I started working on adding content 
 
 
 ### Alex Hamilton
+Built basic functionality of the request page using stubbed/mocked frontend development. Will add the listing of current requests with pagination and will later test. 
 
 ### Mehreen Khan
 
