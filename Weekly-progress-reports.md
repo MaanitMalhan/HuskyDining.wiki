@@ -138,6 +138,20 @@ Started working on database/table for reviews. worked a bit on backend.
 ### Mehreen Khan
 
 ### Maanit Malhan
-Merged the code bases went though the code. Started working on adding content to the landing page.
+Merged the code bases went though the code. I started working on adding content to the landing page.
+
+### Chikwendu Mgbechi
+
+## 2/5 - 2/12
+
+### Aravind Adusumalli
+
+
+### Alex Hamilton
+
+### Mehreen Khan
+
+### Maanit Malhan
+Made the basic front-end design. Most of the code is complete. I will push it soon. Some of the design elements need to be polished before I push up the code.
 
 ### Chikwendu Mgbechi
