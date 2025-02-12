@@ -132,7 +132,7 @@ Started working on database/table for reviews. worked a bit on backend.
 
 ### Aravind Adusumalli
 
-
+went through code to understand backend.
 ### Alex Hamilton
 
 ### Mehreen Khan
@@ -145,7 +145,7 @@ Merged the code bases went though the code. I started working on adding content 
 ## 2/5 - 2/12
 
 ### Aravind Adusumalli
-
+completed about page (this weeks requirements).
 
 ### Alex Hamilton
 Built basic functionality of the request page using stubbed/mocked frontend development. Will add the listing of current requests with pagination and will later test. 
