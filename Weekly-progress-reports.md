@@ -156,3 +156,4 @@ Built basic functionality of the request page using stubbed/mocked frontend deve
 Made the basic front-end design. Most of the code is complete. I will push it soon. Some of the design elements need to be polished before I push up the code.
 
 ### Chikwendu Mgbechi
+Started work on request page front-end. Started implementing mailing to all actions that need it.
