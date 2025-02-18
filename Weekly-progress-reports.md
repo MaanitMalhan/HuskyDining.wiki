@@ -136,6 +136,7 @@ went through code to understand backend.
 ### Alex Hamilton
 
 ### Mehreen Khan
+Went through backend code but on local; outdated because of fork. I researched on tokens and 2fa.
 
 ### Maanit Malhan
 Merged the code bases went though the code. I started working on adding content to the landing page.
@@ -151,6 +152,7 @@ completed about page (this weeks requirements).
 Built basic functionality of the request page using stubbed/mocked frontend development. Will add the listing of current requests with pagination and will later test. 
 
 ### Mehreen Khan
+Got rid of fork so it wouldn't cause errors; caused my local code to be outdated. Started brainstorming on how to make donate page and incorporate backend into it. Looked at the design elements.
 
 ### Maanit Malhan
 Made the basic front-end design. Most of the code is complete. I will push it soon. Some of the design elements need to be polished before I push up the code.
