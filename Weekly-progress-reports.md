@@ -159,3 +159,15 @@ Made the basic front-end design. Most of the code is complete. I will push it so
 
 ### Chikwendu Mgbechi
 Started work on request page front-end. Started implementing mailing to all actions that need it.
+
+## 2/12 - 2/19
+
+### Aravind Adusumalli
+
+### Alex Hamilton
+
+### Mehreen Khan
+
+### Maanit Malhan
+
+### Chikwendu Mgbechi
