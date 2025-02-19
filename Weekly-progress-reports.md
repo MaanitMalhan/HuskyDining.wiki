@@ -169,5 +169,6 @@ Started work on request page front-end. Started implementing mailing to all acti
 ### Mehreen Khan
 
 ### Maanit Malhan
+Started working on the header and footer design, and cleaned up extra files from the website. 
 
 ### Chikwendu Mgbechi
