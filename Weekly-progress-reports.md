@@ -142,6 +142,7 @@ Went through backend code but on local; outdated because of fork. I researched o
 Merged the code bases went though the code. I started working on adding content to the landing page.
 
 ### Chikwendu Mgbechi
+Worked on 2fa, worked on script to send user email about events.
 
 ## 2/5 - 2/12
 
@@ -173,3 +174,4 @@ Polished up request page. Created scripts to generate dummy/fake reviews, users,
 Started working on the header and footer design, and cleaned up extra files from the website. 
 
 ### Chikwendu Mgbechi
+Continued work on page that anyone can make request from not just people logged in. Worked on resetting auth controller. Started testing request flow.
