@@ -169,6 +169,7 @@ Started work on request page front-end. Started implementing mailing to all acti
 Polished up request page. Created scripts to generate dummy/fake reviews, users, and requests of any size and outputted as jsons. 
 
 ### Mehreen Khan
+Updated local machine for new and recent style of the site. Started working on the donate page; researched on how to incorporate it with the style of the site. Connected it to backend but we realized more functionality for donate transactions is needed in backend; transactions not going through. 
 
 ### Maanit Malhan
 Started working on the header and footer design, and cleaned up extra files from the website. 
