@@ -165,6 +165,7 @@ Started work on request page front-end. Started implementing mailing to all acti
 ### Aravind Adusumalli
 
 ### Alex Hamilton
+Polished up request page. Created scripts to generate dummy/fake reviews, users, and requests of any size and outputted as jsons. 
 
 ### Mehreen Khan
 
