@@ -164,6 +164,7 @@ Started work on request page front-end. Started implementing mailing to all acti
 ## 2/12 - 2/19
 
 ### Aravind Adusumalli
+Worked on logged in web page for the site. looked up ways to improve UX.
 
 ### Alex Hamilton
 Polished up request page. Created scripts to generate dummy/fake reviews, users, and requests of any size and outputted as jsons. 
