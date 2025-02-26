@@ -185,3 +185,6 @@ Continued work on page that anyone can make request from not just people logged 
 
 ### Chikwendu Mgbechi
 Both Flex pass request and points request used to be in the same table. Refactored it so they are in different tables. Refactored Request model and controllers in backend to flexpass and points being from diffrent tables.
+
+### Mehreen Khan
+Continued work on donate page,cleaned up for a better visual but nothing pushed so might need adjustments. Waiting for the push now that I know that refactoring has been done. Looked into setting up email/duo confirmations for large transactions but needed the rest of backend for donate.
