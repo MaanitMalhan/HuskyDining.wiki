@@ -178,15 +178,7 @@ Started working on the header and footer design, and cleaned up extra files from
 ### Chikwendu Mgbechi
 Continued work on page that anyone can make request from not just people logged in. Worked on resetting auth controller. Started testing request flow.
 
-## 2/20 - 2/25
 
-### Aravind Adusumalli
+## 2/26
 
-### Alex Hamilton
-
-### Mehreen Khan
-
-### Maanit Malhan
-Finished component design tested some color schemes. Will be merging all codebases this week for final rounds of testing.
-
-### Chikwendu Mgbechi
+### Finished logged in page and cleaned up register page for new users for better user experience since previous one was not the best for user.
