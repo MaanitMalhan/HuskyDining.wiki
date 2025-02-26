@@ -182,3 +182,6 @@ Continued work on page that anyone can make request from not just people logged 
 ## 2/26
 
 ### Aravind:  Finished logged in page and cleaned up register page for new users for better user experience since previous one was not the best for user.
+
+### Chikwendu Mgbechi
+Both Flex pass request and points request used to be in the same table. Refactored it so they are in different tables. Refactored Request model and controllers in backend to flexpass and points being from diffrent tables.
