@@ -181,4 +181,4 @@ Continued work on page that anyone can make request from not just people logged 
 
 ## 2/26
 
-### Finished logged in page and cleaned up register page for new users for better user experience since previous one was not the best for user.
+### Aravind:  Finished logged in page and cleaned up register page for new users for better user experience since previous one was not the best for user.
