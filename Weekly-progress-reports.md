@@ -200,12 +200,20 @@ Finished component design tested some color schemes. Will be merging all codebas
 
 Made a new interactive menu page. Shows all the nutrition info and lists all items being served at each dining hall. 
 
+### Chikwendu Mgbechi
+Did some additional work on request front end.
+
 ## 3/12
 ### Aravind Adusumalli:
 Fixed menu page header and faulty links. I also cleaned up the page for better readability and ease of user experience. Changed colors to be similar to UConn standards.
+
 ### Alex Hamilton
 Fixed the dashboard page, displaying user profile and history of transactions in the form of a list, the style being similar to the home page. Currently works with test data and will add backend API calls to retrieve the transactions. 
 
 ### Maanit Malhan
 
 Fixed minor bugs around website like being able to request negative value flexpasses. Changed what home page logged-in users see, etc. 
+
+### Chikwendu Mgbechi
+
+Didn't do alot of work this week, was occupied with test. Planning on doing a bunch over break since I will be staying on campus.
