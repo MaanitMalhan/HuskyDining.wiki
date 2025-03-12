@@ -201,7 +201,8 @@ Finished component design tested some color schemes. Will be merging all codebas
 Made a new interactive menu page. Shows all the nutrition info and lists all items being served at each dining hall. 
 
 ## 3/12
-
+### Aravind Adusumalli:
+Fixed menu page header and faulty links. I also cleaned up the page for better readability and ease of user experience. Changed colors to be similar to UConn standards.
 ### Alex Hamilton
 Fixed the dashboard page, displaying user profile and history of transactions in the form of a list, the style being similar to the home page. Currently works with test data and will add backend API calls to retrieve the transactions. 
 
