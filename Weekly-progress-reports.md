@@ -190,5 +190,7 @@ Both Flex pass request and points request used to be in the same table. Refactor
 Continued work on donate page,cleaned up for a better visual but nothing pushed so might need adjustments. Waiting for the push now that I know that refactoring has been done. Looked into setting up email/duo confirmations for large transactions but needed the rest of backend for donate.
 
 ## Maanit Malhan
-
 Finished component design tested some color schemes. Will be merging all codebases this week for final rounds of testing
+
+## Alex Hamilton
+Fixed the dashboard page, displaying user profile and history of transactions in the form of a list, the style being similar to the home page. Currently works with test data and will add backend API calls to retrieve the transactions. 
