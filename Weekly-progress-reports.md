@@ -196,6 +196,8 @@ Finished component design tested some color schemes. Will be merging all codebas
 
 ## 3/6
 
+### Aravind Adusumalli
+Worked on cleaning up Front end and debugging issues.
 ### Maanit Malhan
 
 Made a new interactive menu page. Shows all the nutrition info and lists all items being served at each dining hall. 
