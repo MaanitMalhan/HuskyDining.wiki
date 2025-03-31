@@ -10,4 +10,5 @@
 * [Routing and Navigation System](https://github.com/MaanitMalhan/HuskyDining/wiki/Routing-And-Navigation#routing-and-navigation-in-huskydining)
 * [Stubbing](https://github.com/MaanitMalhan/HuskyDining/wiki/Stubbing#stubbing)
 * [Error Handling](https://github.com/MaanitMalhan/HuskyDining/wiki/Error-Handling#error-handling-in-huskydining)
+* [Husky Dining 2.0](https://github.com/MaanitMalhan/HuskyDining/wiki/Overhaul-%E2%80%90-Making-Husky-Dining-2.0)
 * [Weekly Reports](https://github.com/MaanitMalhan/HuskyDining/wiki/Weekly-progress-reports#team-13---flexpass-progress-reports)
