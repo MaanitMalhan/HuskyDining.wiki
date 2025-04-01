@@ -219,3 +219,8 @@ Fixed minor bugs around website like being able to request negative value flexpa
 ### Chikwendu Mgbechi
 
 Didn't do alot of work this week, was occupied with test. Planning on doing a bunch over break since I will be staying on campus.
+
+
+April:
+
+### Aravind Adusumalli: standardized the header across all pages for it to be cohesive. fixed login page, request page for better UX. 
