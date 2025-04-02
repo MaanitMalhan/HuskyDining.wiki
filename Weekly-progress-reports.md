@@ -223,6 +223,9 @@ Created api routes for specials, hall hours, and favorites but had issues when c
 
 Didn't do alot of work this week, was occupied with test. Planning on doing a bunch over break since I will be staying on campus.
 
+## 3/19
+
+Spring Break
 
 ## 4/02
 
