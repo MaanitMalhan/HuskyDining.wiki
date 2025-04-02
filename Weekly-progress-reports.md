@@ -216,11 +216,19 @@ Fixed the dashboard page, displaying user profile and history of transactions in
 
 Fixed minor bugs around website like being able to request negative value flexpasses. Changed what home page logged-in users see, etc. 
 
+### Mehreen Khan:
+Created api routes for specials, hall hours, and favorites but had issues when connecting it to front end. Tried implementing with dummy data
+
 ### Chikwendu Mgbechi
 
 Didn't do alot of work this week, was occupied with test. Planning on doing a bunch over break since I will be staying on campus.
 
 
-April:
+## 4/02
 
-### Aravind Adusumalli: standardized the header across all pages for it to be cohesive. fixed login page, request page for better UX. 
+### Aravind Adusumalli: 
+
+standardized the header across all pages for it to be cohesive. fixed login page, request page for better UX. 
+
+### Mehreen Khan:
+Added data into the logged in page to display specials, favorites, and dining hall hours. Had api but put it all in the loggedin.jsx file. Cleaned up for better display and removed pricing. The buttons direct to the actual sites; some hours displayed. 
