@@ -234,8 +234,9 @@ Spring Break
 standardized the header across all pages for it to be cohesive. fixed login page, request page for better UX. Worked with Mehreen to help troubleshoot her dynamic programming issue.
 
 ### Mehreen Khan:
+
 Added data into the logged in page to display specials, favorites, and dining hall hours. Had api but put it all in the loggedin.jsx file. Cleaned up for better display and removed pricing. The buttons direct to the actual sites; some hours displayed. 
 
+### Maanit Malhan
 
-##4/15
-### Aravind: fixed error in points frontend. It was not allowing to request points. Noticed backend logic for points heavily had flexpass variables in it and relayed to team who were working backend to take a look at that to confirm. 
+Finalized all details made sure the project was ready for demo day by running tests. Cleaned up all issues. 
